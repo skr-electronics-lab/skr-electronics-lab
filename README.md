@@ -50,7 +50,7 @@ IoT & Edge-AI firmware, Android/Flutter apps, Arduino libraries — India 🇮�
 | 💡 **[VibeLED](https://github.com/skr-electronics-lab/VibeLED)** | 50+ LED effects |
 
 ## 📝 Latest tutorials
-<!-- BLOG-POST-LIST:START -->- [XiaoZhi AI on an ESP32-C3 Super Mini: the smallest voice chatbot build](https://skrelectronicslab.com/xiaozhi-ai-esp32-c3-super-mini/)- [Bleeky Bot: a tiny ESP32-C3 Super Mini keychain robot](https://skrelectronicslab.com/bleeky-esp32-c3-super-mini-keychain/)- [DIY Metal Detector Without Arduino: The 2-Transistor Upgrade](https://skrelectronicslab.com/diy-metal-detector-without-arduino-custom-pcb/)- [GroqSTT: High-Speed Voice Recognition for ESP32 and ESP32-S3 with INMP441 Microphone](https://skrelectronicslab.com/groqstt-esp32-speech-to-text-whisper-inmp441/)- [FlyRadar32: Standalone ESP32 ADS-B Aircraft Radar &amp; Desktop Flight Tracker](https://skrelectronicslab.com/flyradar32-standalone-esp32-ads-b-aircraft-radar/)<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [MX Player on ESP32: a pocket movie player with sound](https://skrelectronicslab.com/mx-player-on-esp32-pocket-video-player/)- [XiaoZhi AI on an ESP32-C3 Super Mini: the smallest voice chatbot build](https://skrelectronicslab.com/xiaozhi-ai-esp32-c3-super-mini/)- [Bleeky Bot: a tiny ESP32-C3 Super Mini keychain robot](https://skrelectronicslab.com/bleeky-esp32-c3-super-mini-keychain/)- [DIY Metal Detector Without Arduino: The 2-Transistor Upgrade](https://skrelectronicslab.com/diy-metal-detector-without-arduino-custom-pcb/)- [GroqSTT: High-Speed Voice Recognition for ESP32 and ESP32-S3 with INMP441 Microphone](https://skrelectronicslab.com/groqstt-esp32-speech-to-text-whisper-inmp441/)<!-- BLOG-POST-LIST:END -->
 
 ## 🧰 Toolbox
 
