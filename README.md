@@ -50,7 +50,7 @@ IoT & Edge-AI firmware, Android/Flutter apps, Arduino libraries — India 🇮�
 | 💡 **[VibeLED](https://github.com/skr-electronics-lab/VibeLED)** | 50+ LED effects |
 
 ## 📝 Latest tutorials
-<!-- BLOG-POST-LIST:START -->- [How to flash ESP32 firmware from your Android phone](https://skrelectronicslab.com/flash-esp32-from-android-phone/)- [MX Player on ESP32: a pocket movie player with sound](https://skrelectronicslab.com/mx-player-on-esp32-pocket-video-player/)- [XiaoZhi AI on an ESP32-C3 Super Mini: the smallest voice chatbot build](https://skrelectronicslab.com/xiaozhi-ai-esp32-c3-super-mini/)- [Bleeky Bot: a tiny ESP32-C3 Super Mini keychain robot](https://skrelectronicslab.com/bleeky-esp32-c3-super-mini-keychain/)- [DIY Metal Detector Without Arduino: The 2-Transistor Upgrade](https://skrelectronicslab.com/diy-metal-detector-without-arduino-custom-pcb/)<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [MX Player on ESP32: a 1.8″ TFT video player with buttons or encoder](https://skrelectronicslab.com/esp32-video-player-1-8-inch-st7735-tft/)- [How to flash ESP32 firmware from your Android phone](https://skrelectronicslab.com/flash-esp32-from-android-phone/)- [MX Player on ESP32: a pocket movie player with sound](https://skrelectronicslab.com/mx-player-on-esp32-pocket-video-player/)- [XiaoZhi AI on an ESP32-C3 Super Mini: the smallest voice chatbot build](https://skrelectronicslab.com/xiaozhi-ai-esp32-c3-super-mini/)- [Bleeky Bot: a tiny ESP32-C3 Super Mini keychain robot](https://skrelectronicslab.com/bleeky-esp32-c3-super-mini-keychain/)<!-- BLOG-POST-LIST:END -->
 
 ## 🧰 Toolbox
 
